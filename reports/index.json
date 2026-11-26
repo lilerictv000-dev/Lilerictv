@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261126-132736-h5lz",
+      "title": "Grim Charizard",
+      "commanders": [
+        "Grim Charizard"
+      ],
+      "guild": {
+        "id": "4C81395D-5BBC-EF11-81AC-95DFE50946EB",
+        "name": "Nodes First",
+        "tag": "BOIS"
+      },
+      "dateStart": "2026-11-26T02:27:36.000Z",
+      "dateEnd": "2026-11-26T03:13:09.659Z",
+      "dateLabel": "26/11/2026, 13:27:36 - 26/11/2026, 14:13:09",
+      "url": "https://lilerictv000-dev.github.io/Lilerictv/?report=20261126-132736-h5lz",
+      "publishedBy": "lilerictv000-dev",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 11,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 13,
+        "avgEnemySize": 48
+      }
+    },
+    {
       "id": "20261119-204114-nbjp",
       "title": "Furry Ringleader",
       "commanders": [
