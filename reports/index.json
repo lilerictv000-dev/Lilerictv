@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-171343-ieb2",
+      "title": "Kearserges",
+      "commanders": [
+        "Kearserges"
+      ],
+      "guild": {
+        "id": "2AB3F484-D704-EE11-81AB-F50023EE1BF3",
+        "name": "Simply Not Kool",
+        "tag": "SNK"
+      },
+      "dateStart": "2026-11-28T06:13:43.000Z",
+      "dateEnd": "2026-11-28T07:05:29.439Z",
+      "dateLabel": "28/11/2026, 17:13:43 - 28/11/2026, 18:05:29",
+      "url": "https://lilerictv000-dev.github.io/Lilerictv/?report=20261128-171343-ieb2",
+      "publishedBy": "lilerictv000-dev",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 40,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 54
+      }
+    },
+    {
       "id": "20261126-132736-h5lz",
       "title": "Grim Charizard",
       "commanders": [
