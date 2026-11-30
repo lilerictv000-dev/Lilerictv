@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261130-205746-2scb",
+      "title": "Furry Ringleader",
+      "commanders": [
+        "Furry Ringleader"
+      ],
+      "guild": {
+        "id": "F9F82CBF-0E94-E811-81A8-A25FC8B1A2FE",
+        "name": "Elite Archaeologists",
+        "tag": "eA"
+      },
+      "dateStart": "2026-11-30T09:57:46.000Z",
+      "dateEnd": "2026-11-30T10:50:26.104Z",
+      "dateLabel": "30/11/2026, 20:57:46 - 30/11/2026, 21:50:26",
+      "url": "https://lilerictv000-dev.github.io/Lilerictv/?report=20261130-205746-2scb",
+      "publishedBy": "lilerictv000-dev",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 18,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 6,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 12,
+        "avgEnemySize": 18
+      }
+    },
+    {
       "id": "20261129-204826-b5s3",
       "title": "Furry Ringleader",
       "commanders": [
