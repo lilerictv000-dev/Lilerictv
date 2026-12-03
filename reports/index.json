@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.25.2"
   },
   "entries": [
+    {
+      "id": "20261203-161444-l8a6",
+      "title": "Kearserges",
+      "commanders": [
+        "Kearserges"
+      ],
+      "guild": {
+        "id": "2AB3F484-D704-EE11-81AB-F50023EE1BF3",
+        "name": "Simply Not Kool",
+        "tag": "SNK"
+      },
+      "dateStart": "2026-12-03T05:14:44.000Z",
+      "dateEnd": "2026-12-03T06:15:13.453Z",
+      "dateLabel": "03/12/2026, 16:14:44 - 03/12/2026, 17:15:13",
+      "url": "https://lilerictv000-dev.github.io/Lilerictv/?report=20261203-161444-l8a6",
+      "publishedBy": "lilerictv000-dev",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 24,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 46
+      }
+    },
     {
       "id": "20261130-205746-2scb",
       "title": "Furry Ringleader",
