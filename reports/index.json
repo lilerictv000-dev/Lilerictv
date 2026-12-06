@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.2"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261206-210535-ypn3",
+      "title": "Furry Ringleader",
+      "commanders": [
+        "Furry Ringleader"
+      ],
+      "guild": {
+        "id": "F9F82CBF-0E94-E811-81A8-A25FC8B1A2FE",
+        "name": "Elite Archaeologists",
+        "tag": "eA"
+      },
+      "dateStart": "2026-12-06T10:05:35.000Z",
+      "dateEnd": "2026-12-06T10:56:49.369Z",
+      "dateLabel": "06/12/2026, 21:05:35 - 06/12/2026, 21:56:49",
+      "url": "https://lilerictv000-dev.github.io/Lilerictv/?report=20261206-210535-ypn3",
+      "publishedBy": "lilerictv000-dev",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 24,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 28
+      }
+    },
     {
       "id": "20261203-161444-l8a6",
       "title": "Kearserges",
