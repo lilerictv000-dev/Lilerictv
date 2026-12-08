@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261209-003145-8k9r",
+      "title": "Jul The Nineth",
+      "commanders": [
+        "Jul The Nineth"
+      ],
+      "guild": {
+        "id": "F3752ED4-C6D2-ED11-8465-0228F2FB5E53",
+        "name": "Chicken Steak",
+        "tag": "GPie"
+      },
+      "dateStart": "2026-12-08T13:31:45.000Z",
+      "dateEnd": "2026-12-08T14:27:44.301Z",
+      "dateLabel": "09/12/2026, 00:31:45 - 09/12/2026, 01:27:44",
+      "url": "https://lilerictv000-dev.github.io/Lilerictv/?report=20261209-003145-8k9r",
+      "publishedBy": "lilerictv000-dev",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 22,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 37
+      }
+    },
+    {
       "id": "20261208-210705-eeze",
       "title": "Furry Ringleader",
       "commanders": [
