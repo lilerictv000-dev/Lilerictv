@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261212-000652-lizp",
+      "title": "Furry Ringleader",
+      "commanders": [
+        "Furry Ringleader"
+      ],
+      "guild": {
+        "id": "F9F82CBF-0E94-E811-81A8-A25FC8B1A2FE",
+        "name": "Elite Archaeologists",
+        "tag": "eA"
+      },
+      "dateStart": "2026-12-11T13:06:52.000Z",
+      "dateEnd": "2026-12-11T14:00:02.568Z",
+      "dateLabel": "12/12/2026, 00:06:52 - 12/12/2026, 01:00:02",
+      "url": "https://lilerictv000-dev.github.io/Lilerictv/?report=20261212-000652-lizp",
+      "publishedBy": "lilerictv000-dev",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Edge of the Mists",
+            "value": 30,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 15
+      }
+    },
+    {
       "id": "20261210-210550-pzkc",
       "title": "Furry Ringleader",
       "commanders": [
