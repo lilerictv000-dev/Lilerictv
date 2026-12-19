@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261219-133828-bo2q",
+      "title": "No Stab Allowed",
+      "commanders": [
+        "No Stab Allowed"
+      ],
+      "guild": {
+        "id": "00319855-0ADE-E511-80D4-E4115BEBA648",
+        "name": "Didnt Even Dodge",
+        "tag": "DED"
+      },
+      "dateStart": "2026-12-19T02:38:28.000Z",
+      "dateEnd": "2026-12-19T03:32:28.397Z",
+      "dateLabel": "19/12/2026, 13:38:28 - 19/12/2026, 14:32:28",
+      "url": "https://lilerictv000-dev.github.io/Lilerictv/?report=20261219-133828-bo2q",
+      "publishedBy": "lilerictv000-dev",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 20,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 46
+      }
+    },
+    {
       "id": "20261219-002424-sqb0",
       "title": "Furry Ringleader, Im Not Ming, Setsuna Hikari",
       "commanders": [
