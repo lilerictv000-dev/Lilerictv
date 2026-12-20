@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261220-200659-pqn0",
+      "title": "Furry Ringleader",
+      "commanders": [
+        "Furry Ringleader"
+      ],
+      "guild": {
+        "id": "F9F82CBF-0E94-E811-81A8-A25FC8B1A2FE",
+        "name": "Elite Archaeologists",
+        "tag": "eA"
+      },
+      "dateStart": "2026-12-20T09:06:59.000Z",
+      "dateEnd": "2026-12-20T10:02:56.636Z",
+      "dateLabel": "20/12/2026, 20:06:59 - 20/12/2026, 21:02:56",
+      "url": "https://lilerictv000-dev.github.io/Lilerictv/?report=20261220-200659-pqn0",
+      "publishedBy": "lilerictv000-dev",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 31,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 37
+      }
+    },
+    {
       "id": "20261219-133828-bo2q",
       "title": "No Stab Allowed",
       "commanders": [
